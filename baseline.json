@@ -1,0 +1,28 @@
+{
+  "capstone": "5.0.7",
+  "catalog": {
+    "code_bytes": 250368,
+    "coverage_pct": 95.65,
+    "covered_bytes": 239485,
+    "functions": 2893,
+    "instructions": 213796,
+    "leaves": 873,
+    "thunks": 6
+  },
+  "dispatch": 2894,
+  "game": "escape-from-horrorland",
+  "imports": 188,
+  "lift": {
+    "added": 0,
+    "alias_stubs": 856,
+    "catch": 5,
+    "errors": 0,
+    "files": 17,
+    "lifted": 2038,
+    "no_terminator": 0,
+    "unimplemented": {}
+  },
+  "pcrecomp": "a21419f672449b719a658c2edcc6c2bac198eaab",
+  "pefile": "2024.8.26",
+  "sha256": "673eefce018627206a9b659a7d3e3e491a302427bc32b9bf264bb78b12839ff2"
+}

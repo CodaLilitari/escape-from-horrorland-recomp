@@ -1,0 +1,10 @@
+wait 6480
+key 32
+wait 1870
+shot street
+wait 3800
+shot visitor
+key 27
+wait 1830
+shot options
+end

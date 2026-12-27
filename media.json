@@ -1,0 +1,26 @@
+{
+  "DATA/DISK1.CFS": [
+    641794696,
+    "a966c147a0cc25184ac0319c3b07e95fa31379e0d48110fa111b59627aa0292d"
+  ],
+  "DATA/DISK2.CFS": [
+    648269675,
+    "b815b4b6fcce2318f2f1df950bcdad42e2359760693dd2830b84a252de9b21cd"
+  ],
+  "DATA/DISKID.1": [
+    1,
+    "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+  ],
+  "DATA/DISKID.2": [
+    1,
+    "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+  ],
+  "DATA/INDEX.MDI": [
+    8363,
+    "749487f841e4a556a210611ece9ece7591f326a16b697741f87d69e07f99d25e"
+  ],
+  "SETUP/IR32_32.DLL": [
+    193024,
+    "e1c15930abfe709afd85568706c63055b9e7a5eb14c8b60b7b28e707aaf4805b"
+  ]
+}

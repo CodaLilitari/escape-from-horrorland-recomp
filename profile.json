@@ -1,0 +1,19 @@
+{
+  "id": "escape-from-horrorland",
+  "title": "Goosebumps: Escape from HorrorLand",
+  "exe": "gb.exe",
+  "size": 308736,
+  "sha256": "673eefce018627206a9b659a7d3e3e491a302427bc32b9bf264bb78b12839ff2",
+  "entry": 4421808,
+  "winmain": 4237440,
+  "startup_seeds": [],
+  "runtime_seeds": [4414000],
+  "probes": [
+    4305616,
+    4305520
+  ],
+  "video_imports": 0,
+  "cases": 118,
+  "results": "6cc81a9c6bfe7b50c533d969205554d5ee18f174106b8a27e10c8dd18721a2cc",
+  "uncertain_probes": []
+}
