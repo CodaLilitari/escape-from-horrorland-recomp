@@ -2,6 +2,8 @@
 
 A Windows comparison build for the 1996 CD-ROM. It uses [sp00nznet's PCRecomp](https://github.com/sp00nznet/pcrecomp/tree/a21419f672449b719a658c2edcc6c2bac198eaab) to translate your own executable to C. The launcher lets you switch between **Translated C** and **Original x86** on the same machine. Both use the same window, input, file and DirectDraw adapters.
 
+**Play with [ChaosBumps Engine](https://github.com/CodaLilitari/chaosbumps-engine/tree/combined/four-games).** Build our four-game test branch to restore [maze sound effects](https://github.com/CodaLilitari/chaosbumps-engine/blob/combined/four-games/doc/restoring-sound.md) from your own discs. With the [upstream launcher](https://github.com/cyberpunkgothic/chaosbumps-engine/releases/latest), you can import both discs once, play without swapping CDs, watch videos in full color and use WASD in the mazes.
+
 ![The opening street in HorrorLand, with the game cursor beside a streetlamp](docs/street.png)
 
 *The translated build at 640 × 480. Press Space during the introduction to reach this street. Escape opens Options.*
@@ -26,7 +28,7 @@ Treat this as a comparison build. The original mode runs the CD's machine code u
 
 ## Related work
 
-[ChaosBumps](https://github.com/cyberpunkgothic/chaosbumps-engine) takes its own approach to running the game. This independent baseline keeps the two implementations separate. Other comparison projects cover [Attack of the Mutant](https://github.com/CodaLilitari/attack-of-the-mutant-recomp), [Chaos Island](https://github.com/CodaLilitari/chaos-island-recomp) and [Small Soldiers](https://github.com/CodaLilitari/small-soldiers-recomp).
+[cyberpunkgothic](https://github.com/cyberpunkgothic/chaosbumps-engine) maintains the upstream ChaosBumps Engine. Other comparison projects cover [Attack of the Mutant](https://github.com/CodaLilitari/attack-of-the-mutant-recomp), [Chaos Island](https://github.com/CodaLilitari/chaos-island-recomp) and [Small Soldiers](https://github.com/CodaLilitari/small-soldiers-recomp).
 
 [Building and testing](docs/testing.md) · [Contributing](CONTRIBUTING.md) · [Credits and rights](NOTICE)
 
