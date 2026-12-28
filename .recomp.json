@@ -1,0 +1,39 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Goosebumps: Escape from HorrorLand",
+  "wikidata": "Q56062983",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": {
+    "revision": "1996 English Windows two-CD set",
+    "size": 308736
+  },
+  "project": "escape-from-horrorland-recomp",
+  "status": "in-progress",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "pcrecomp",
+  "approach": "PCRecomp translates gb.exe to C. The Windows player can also run the original x86 code with the same display and input adapters.",
+  "maintainers": [
+    {
+      "name": "Andrei Kiralv",
+      "link": "https://github.com/CodaLilitari"
+    }
+  ],
+  "links": [
+    {
+      "label": "CD setup and controls",
+      "url": "https://github.com/CodaLilitari/escape-from-horrorland-recomp/blob/main/README.md"
+    },
+    {
+      "label": "Supported executable and SHA-256",
+      "url": "https://github.com/CodaLilitari/escape-from-horrorland-recomp/blob/main/profile.json"
+    },
+    {
+      "label": "Comparison tests",
+      "url": "https://github.com/CodaLilitari/escape-from-horrorland-recomp/blob/main/docs/testing.md"
+    }
+  ],
+  "notes": "Supply both English CDs. Both modes play the introduction, enter the first street and open Options. The player uses the Indeo decoder from Disc 1. Audio is silent. Disc changes, saves and the full story still need testing."
+}
